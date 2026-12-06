@@ -15,7 +15,7 @@ footer_text: "" # the "Since 2024 / page views" banner now lives in _includes/pa
 # .github/workflows/viberank.yml — do not edit that value by hand.
 cv_pdf: ziquanwei_cv_for_intern.pdf # sidebar CV icon on the about page
 viberank_profile: https://viberank.app/profile/Chrisa142857
-viberank_og_image: https://www.viberank.app/api/og?type=profile&username=Chrisa142857&cost=38253&tokens=70.4B&rank=182&days=179&streak=62&tools=antigravity%2Cclaude%2Ccodex%2Copencode&hm=1223322121212232221110100122232211411134410343331023322112333443234443244443111122441333341123223413443344444441&v=38253-179-182
+viberank_og_image: https://www.viberank.app/api/og?type=profile&username=Chrisa142857&cost=38304&tokens=70.6B&rank=184&days=180&streak=63&tools=antigravity%2Cclaude%2Ccodex%2Copencode&hm=2233221212122322211101001222322114111344103433210133221123334432344432444431111224413333411232234134433444444431&v=38304-180-184
 keywords: Ziquan, Wei, academic-website, Machine Learning, Medical Imaging, Neuroscience # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ☀️ # the ⚛️ emoji used as the favicon (alternatively, provide image name in /assets/img/)
